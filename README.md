@@ -1,6 +1,6 @@
 # 💫 Hi, I'm Govind Singh
 
-🎓 B.Tech CSE Student (6th Semester)  
+🎓 B.Tech CSE Student (7th Semester)  
 🤖 AI • Machine Learning • Deep Learning  
 📍 India  
 
